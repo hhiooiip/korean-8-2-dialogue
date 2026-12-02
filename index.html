@@ -316,11 +316,10 @@ function renderDetail(i){
   detail.className = 'detail' + (quiz ? ' quiz' : '');
   detail.innerHTML = `
     <div class="eyebrow2"><span class="pill ${wcls}">${ln.spk} · ${ln.who}</span>${ln.tag ? `<em class="tag2">${ln.tag}</em>` : ''}
-      <span>${i+1} / ${DATA.lines.length}</span><span class="num-big">${ln.spk === '마리코' ? 'MARIKO' : 'JIYEON'}</span></div>
+      <span>${i+1} / ${DATA.lines.length}</span><span class="num-big">${ln.spk === '마리코' ? 'MARIKO' : 'JIYEON'}</span><button class="btn primary" id="reveal" style="margin-left:12px">显示答案</button></div>
     <p class="kr">${krHtml(ln)}</p>
     <div class="say"><button class="btn" id="replay">▶ 再听一遍</button>
-      <span class="note">点击左侧句子切换 · 键盘 1–6</span>
-      <button class="btn primary" id="reveal" style="margin-left:auto">显示答案</button></div>
+      <span class="note">点击左侧句子切换 · 键盘 1–6</span></div>
     <div class="ans">
       <div class="block first"><p class="lab">中文谐音</p><p class="ph">${ln.ph}</p></div>
       <div class="block"><p class="lab">整句翻译</p><p class="zh">${ln.zh}</p></div>
